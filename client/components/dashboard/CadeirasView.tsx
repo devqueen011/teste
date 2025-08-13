@@ -675,6 +675,13 @@ export function CadeirasView() {
           ))}
         </div>
 
+        {/* Demo de Digitalização */}
+        {mostrarDemo && (
+          <div className="mt-8">
+            <DigitalizacaoDemo />
+          </div>
+        )}
+
         {/* Estatísticas Gerais */}
         <div className="mt-8 bg-white border border-[#CED8E5] rounded-lg p-6">
           <h3 className="text-lg font-semibold text-[#0C1E33] mb-4 flex items-center gap-2">
