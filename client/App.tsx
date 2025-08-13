@@ -12,6 +12,9 @@ import ExamBoard from "./pages/ExamBoard";
 import Homeworks from "./pages/Homeworks";
 import GradeReport from "./pages/GradeReport";
 import Cadeiras from "./pages/Cadeiras";
+import PlanoEstudos from "./pages/PlanoEstudos";
+import Presencas from "./pages/Presencas";
+import Biblioteca from "./pages/Biblioteca";
 import Test from "./pages/Test";
 import NotFound from "./pages/NotFound";
 
@@ -30,6 +33,9 @@ const App = () => (
           <Route path="/trabalhos" element={<Homeworks />} />
           <Route path="/notas" element={<GradeReport />} />
           <Route path="/cadeiras" element={<Cadeiras />} />
+          <Route path="/plano-estudos" element={<PlanoEstudos />} />
+          <Route path="/presencas" element={<Presencas />} />
+          <Route path="/biblioteca" element={<Biblioteca />} />
           <Route path="/test" element={<Test />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
