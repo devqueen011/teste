@@ -29,6 +29,9 @@ export function Sidebar({ activeItem = "dashboard" }: { activeItem?: string }) {
     if (location.pathname === "/trabalhos") return "Trabalhos";
     if (location.pathname === "/notas") return "Notas";
     if (location.pathname === "/cadeiras") return "Cadeiras Inscritas";
+    if (location.pathname === "/plano-estudos") return "Plano de Estudos";
+    if (location.pathname === "/presencas") return "Presenças";
+    if (location.pathname === "/biblioteca") return "Biblioteca";
     return "Painel";
   };
 
@@ -40,9 +43,9 @@ export function Sidebar({ activeItem = "dashboard" }: { activeItem?: string }) {
     { icon: ClipboardCheck, label: "Trabalhos", path: "/trabalhos" },
     { icon: TrendingUp, label: "Notas", path: "/notas" },
     { icon: Book, label: "Cadeiras Inscritas", path: "/cadeiras" },
-    { icon: Archive, label: "Plano de Estudos", path: "#" },
-    { icon: CalendarCheck, label: "Presenças", path: "#" },
-    { icon: Book, label: "Biblioteca", path: "#" },
+    { icon: Archive, label: "Plano de Estudos", path: "/plano-estudos" },
+    { icon: CalendarCheck, label: "Presenças", path: "/presencas" },
+    { icon: Book, label: "Biblioteca", path: "/biblioteca" },
   ];
   return (
     <div
