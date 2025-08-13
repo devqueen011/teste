@@ -418,20 +418,7 @@ export function EditorApontamentos({
               onChange={(e) => onConteudoChange(e.target.value)}
               rows={16}
               className="w-full px-4 py-3 border border-[#CED8E5] rounded-lg text-sm font-mono resize-none focus:outline-none focus:ring-2 focus:ring-[#D7CE07] focus:border-transparent"
-              placeholder="Escreva o seu apontamento aqui... (Suporta Markdown)
-
-Exemplos:
-# Título Principal
-## Subtítulo
-**Texto em negrito**
-*Texto em itálico*
-- Lista de itens
-1. Lista numerada
-`código inline`
-
-
-Bloco de código
-```"
+              placeholder="Escreva o seu apontamento aqui... (Suporta Markdown)&#10;&#10;Exemplos:&#10;# Título Principal&#10;## Subtítulo&#10;**Texto em negrito**&#10;*Texto em itálico*&#10;- Lista de itens&#10;1. Lista numerada&#10;`código inline`&#10;&#10;Bloco de código&#10;```"
             />
             <div className="mt-2 text-xs text-[#495D72] flex items-center gap-4">
               <span>Suporta formatação Markdown</span>
