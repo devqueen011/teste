@@ -25,6 +25,7 @@ import {
   X,
 } from "lucide-react";
 import { EditorApontamentos } from "./EditorApontamentos";
+import { DigitalizacaoDemo } from "./DigitalizacaoDemo";
 
 interface Cadeira {
   id: number;
@@ -264,7 +265,7 @@ int partition(vector<int>& arr, int low, int high) {
 - Eliminação de dependências parciais
 - Todos os atributos não-chave devem depender completamente da chave primária
 
-### 3�� Forma Normal (3NF)
+### 3ª Forma Normal (3NF)
 - Deve estar em 2NF
 - Eliminação de dependências transitivas
 - Nenhum atributo não-chave deve depender de outro atributo não-chave
@@ -547,6 +548,7 @@ export function CadeirasView() {
     tags: [] as string[],
     anexos: [] as Anexo[],
   });
+  const [mostrarDemo, setMostrarDemo] = useState(false);
 
   const getCorImportancia = (importancia: string) => {
     switch (importancia) {
