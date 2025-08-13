@@ -24,10 +24,11 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
-          <Route path="/schedule" element={<Schedule />} />
-          <Route path="/exam-board" element={<ExamBoard />} />
-          <Route path="/homeworks" element={<Homeworks />} />
-          <Route path="/grade-report" element={<GradeReport />} />
+          <Route path="/horario" element={<Schedule />} />
+          <Route path="/exames" element={<ExamBoard />} />
+          <Route path="/trabalhos" element={<Homeworks />} />
+          <Route path="/notas" element={<GradeReport />} />
+          <Route path="/cadeiras" element={<Index />} />
           <Route path="/test" element={<Test />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
