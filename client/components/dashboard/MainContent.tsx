@@ -13,23 +13,22 @@ export function MainContent() {
         {/* Welcome Message */}
         <div className="flex items-center gap-2 mb-6">
           <span className="text-xl">👋</span>
-          <h1 className="text-[#0C1E33] text-2xl font-normal">
-            Welcome, Merna!
+          <h1 className="text-[#0C1E33] text-xl font-normal">
+            Bem-vindo ao seu painel académico!
           </h1>
         </div>
 
         {/* Get Involved Section */}
         <div className="max-w-2xl">
-          <h2 className="text-[#0C1E33] text-2xl font-semibold mb-4">
-            Get Involved – Join a Club Today!
+          <h2 className="text-[#0C1E33] text-lg font-semibold mb-4">
+            Licenciatura em Engenharia Informática
           </h2>
           <p className="text-[#495D72] text-[16px] mb-6 leading-relaxed">
-            Explore your interests and meet like-minded students by joining one
-            of our many clubs. Whether you're into sports, arts, or academics,
-            there's a club for you. Find your community!
+            Bem-vindo ao seu sistema de gestão académica! Aqui pode acompanhar o seu progresso no curso,
+            gerir apontamentos, consultar notas e exames, e organizar os seus estudos de forma eficiente.
           </p>
           <button className="inline-flex items-center gap-3 bg-transparent text-[#0C1E33] px-4 py-2 rounded text-[16px] font-medium hover:text-[#D7CE07] transition-colors">
-            Learn More
+            Ver Estatísticas Completas
             <ArrowRight className="w-5 h-5 text-[#9F8C09]" />
           </button>
         </div>
@@ -43,11 +42,11 @@ export function MainContent() {
           <div className="flex items-center gap-3">
             <Book className="w-5 h-5 text-[#0C1E33]" />
             <h2 className="text-[#0C1E33] text-[16px] font-medium">
-              Enrolled Courses
+              Cadeiras Inscritas
             </h2>
           </div>
           <button className="text-[#2F80ED] text-[15px] font-medium flex items-center gap-2">
-            View all
+            Ver todas
             <ArrowRight className="w-4 h-4" />
           </button>
         </div>
@@ -66,11 +65,11 @@ export function MainContent() {
               </svg>
             </div>
             <h2 className="text-[#0C1E33] text-[13px] font-medium">
-              Exam Board
+              Calendário de Exames
             </h2>
           </div>
           <button className="text-[#2F80ED] text-[12px] font-medium flex items-center gap-2">
-            View all
+            Ver todos
             <ArrowRight className="w-4 h-4" />
           </button>
         </div>
