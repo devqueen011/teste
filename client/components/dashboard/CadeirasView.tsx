@@ -620,7 +620,7 @@ export function CadeirasView() {
         <div className="mb-6">
           <div className="flex items-center justify-between mb-4">
             <div>
-              <h1 className="text-xl font-semibold text-[#0C1E33] flex items-center gap-3 mb-2">
+              <h1 className="text-base font-semibold text-[#0C1E33] flex items-center gap-3 mb-2">
                 <Book className="w-5 h-5 text-[#D7CE07]" />
                 Cadeiras Inscritas
               </h1>
@@ -647,7 +647,7 @@ export function CadeirasView() {
             >
               <div className="flex items-start justify-between mb-4">
                 <div>
-                  <h3 className="font-semibold text-[#0C1E33] text-lg mb-1">
+                  <h3 className="font-semibold text-[#0C1E33] text-base mb-1">
                     {cadeira.nome}
                   </h3>
                   <p className="text-[#495D72] text-sm">{cadeira.codigo}</p>
@@ -684,30 +684,30 @@ export function CadeirasView() {
 
         {/* Estatísticas Gerais */}
         <div className="mt-8 bg-white border border-[#CED8E5] rounded-lg p-6">
-          <h3 className="text-lg font-semibold text-[#0C1E33] mb-4 flex items-center gap-2">
+          <h3 className="text-base font-semibold text-[#0C1E33] mb-4 flex items-center gap-2">
             <div className="w-1 h-6 bg-[#D7CE07] rounded"></div>
             Resumo dos Apontamentos
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             <div className="text-center">
               <h4 className="text-sm font-medium text-[#495D72] mb-2">Total de Apontamentos</h4>
-              <p className="text-xl font-bold text-[#0C1E33]">
+              <p className="text-lg font-bold text-[#0C1E33]">
                 {cadeirasData.reduce((total, cadeira) => total + cadeira.totalApontamentos, 0)}
               </p>
             </div>
             <div className="text-center">
               <h4 className="text-sm font-medium text-[#495D72] mb-2">Cadeiras Ativas</h4>
-              <p className="text-xl font-bold text-[#0C1E33]">{cadeirasData.length}</p>
+              <p className="text-lg font-bold text-[#0C1E33]">{cadeirasData.length}</p>
             </div>
             <div className="text-center">
               <h4 className="text-sm font-medium text-[#495D72] mb-2">Média por Cadeira</h4>
-              <p className="text-xl font-bold text-[#0C1E33]">
+              <p className="text-lg font-bold text-[#0C1E33]">
                 {Math.round(cadeirasData.reduce((total, cadeira) => total + cadeira.totalApontamentos, 0) / cadeirasData.length)}
               </p>
             </div>
             <div className="text-center">
               <h4 className="text-sm font-medium text-[#495D72] mb-2">Total ECTS</h4>
-              <p className="text-xl font-bold text-[#0C1E33]">
+              <p className="text-lg font-bold text-[#0C1E33]">
                 {cadeirasData.reduce((total, cadeira) => total + cadeira.ects, 0)}
               </p>
             </div>
@@ -732,7 +732,7 @@ export function CadeirasView() {
             </button>
             <div className={`w-6 h-6 ${cadeiraSelecionada.cor} rounded-full`}></div>
             <div>
-              <h1 className="text-xl font-semibold text-[#0C1E33]">
+              <h1 className="text-base font-semibold text-[#0C1E33]">
                 {cadeiraSelecionada.nome}
               </h1>
               <p className="text-[#495D72]">
@@ -803,7 +803,7 @@ export function CadeirasView() {
         // Formulário de criação/edição
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6">
           <div className="flex items-center justify-between mb-6">
-            <h3 className="text-lg font-semibold text-[#0C1E33]">
+            <h3 className="text-base font-semibold text-[#0C1E33]">
               Novo Apontamento
             </h3>
             <button
@@ -918,7 +918,7 @@ export function CadeirasView() {
                 <div className="flex items-start justify-between mb-4">
                   <div className="flex-1">
                     <div className="flex items-center gap-3 mb-2">
-                      <h3 className="font-semibold text-[#0C1E33] text-lg">
+                      <h3 className="font-semibold text-[#0C1E33] text-base">
                         {apontamento.titulo}
                       </h3>
                       {apontamento.favorito && (
@@ -1017,7 +1017,7 @@ export function CadeirasView() {
         <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
           <div className="bg-white rounded-lg p-6 max-w-4xl w-full mx-4 max-h-[90vh] overflow-y-auto">
             <div className="flex items-center justify-between mb-6">
-              <h3 className="text-xl font-semibold text-[#0C1E33]">
+              <h3 className="text-base font-semibold text-[#0C1E33]">
                 {apontamentoSelecionado.titulo}
               </h3>
               <button

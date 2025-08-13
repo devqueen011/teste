@@ -267,7 +267,7 @@ export function GradeReportView() {
       {/* Header Section */}
       <div className="mb-6">
         <div className="flex items-center justify-between mb-4">
-          <h1 className="text-xl font-semibold text-[#0C1E33] flex items-center gap-3">
+          <h1 className="text-base font-semibold text-[#0C1E33] flex items-center gap-3">
             <BarChart3 className="w-5 h-5 text-[#D7CE07]" />
             Pauta de Notas
           </h1>
@@ -298,24 +298,24 @@ export function GradeReportView() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
           <div className="text-center">
             <h3 className="text-sm font-medium text-[#495D72] mb-2">Média Atual</h3>
-            <p className="text-xl font-bold text-[#0C1E33]">{calcularMedia()}</p>
+            <p className="text-lg font-bold text-[#0C1E33]">{calcularMedia()}</p>
             <p className="text-sm text-[#495D72] mt-1">valores (0-20)</p>
           </div>
           <div className="text-center">
             <h3 className="text-sm font-medium text-[#495D72] mb-2">ECTS Realizados</h3>
-            <p className="text-xl font-bold text-[#0C1E33]">
+            <p className="text-lg font-bold text-[#0C1E33]">
               {notasData.reduce((sum, cadeira) => sum + cadeira.ects, 0)}
             </p>
             <p className="text-sm text-[#495D72] mt-1">créditos obtidos</p>
           </div>
           <div className="text-center">
             <h3 className="text-sm font-medium text-[#495D72] mb-2">Cadeiras</h3>
-            <p className="text-xl font-bold text-[#0C1E33]">{notasData.length}</p>
+            <p className="text-lg font-bold text-[#0C1E33]">{notasData.length}</p>
             <p className="text-sm text-[#495D72] mt-1">este semestre</p>
           </div>
           <div className="text-center">
             <h3 className="text-sm font-medium text-[#495D72] mb-2">Presenças Médias</h3>
-            <p className="text-xl font-bold text-[#0C1E33]">
+            <p className="text-lg font-bold text-[#0C1E33]">
               {Math.round(notasData.reduce((sum, cadeira) => sum + cadeira.presencas, 0) / notasData.length)}%
             </p>
             <p className="text-sm text-[#495D72] mt-1">taxa de presença</p>
@@ -326,7 +326,7 @@ export function GradeReportView() {
       {/* Tabela de Notas */}
       <div className="bg-white border border-[#CED8E5] rounded-lg mb-6">
         <div className="p-6 border-b border-[#CED8E5]">
-          <h3 className="text-lg font-semibold text-[#0C1E33] flex items-center gap-2">
+          <h3 className="text-base font-semibold text-[#0C1E33] flex items-center gap-2">
             <div className="w-1 h-6 bg-[#D7CE07] rounded"></div>
             Notas por Cadeira
           </h3>
@@ -413,7 +413,7 @@ export function GradeReportView() {
       {/* Gráficos e Estatísticas */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6">
-          <h3 className="text-lg font-semibold text-[#0C1E33] mb-4 flex items-center gap-2">
+          <h3 className="text-base font-semibold text-[#0C1E33] mb-4 flex items-center gap-2">
             <div className="w-1 h-6 bg-[#D7CE07] rounded"></div>
             Distribuição de Notas
           </h3>
@@ -450,7 +450,7 @@ export function GradeReportView() {
         </div>
 
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6">
-          <h3 className="text-lg font-semibold text-[#0C1E33] mb-4 flex items-center gap-2">
+          <h3 className="text-base font-semibold text-[#0C1E33] mb-4 flex items-center gap-2">
             <div className="w-1 h-6 bg-green-500 rounded"></div>
             Resumo do Desempenho
           </h3>
@@ -493,7 +493,7 @@ export function GradeReportView() {
       {cadeiraSelecionada && (
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6">
           <div className="flex items-center justify-between mb-4">
-            <h3 className="text-lg font-semibold text-[#0C1E33] flex items-center gap-2">
+            <h3 className="text-base font-semibold text-[#0C1E33] flex items-center gap-2">
               <BookOpen className="w-5 h-5 text-[#D7CE07]" />
               {cadeiraSelecionada.cadeira} - Detalhes das Avaliações
             </h3>

@@ -191,7 +191,7 @@ export function ExamBoardView() {
       {/* Header Section */}
       <div className="mb-6">
         <div className="flex items-center justify-between mb-4">
-          <h1 className="text-xl font-semibold text-[#0C1E33] flex items-center gap-3">
+          <h1 className="text-base font-semibold text-[#0C1E33] flex items-center gap-3">
             <FileText className="w-5 h-5 text-[#D7CE07]" />
             Calendário de Exames
           </h1>
@@ -248,7 +248,7 @@ export function ExamBoardView() {
               {/* Header */}
               <div className="flex items-start justify-between mb-4">
                 <div>
-                  <h3 className="font-semibold text-[#0C1E33] text-lg mb-1">
+                  <h3 className="font-semibold text-[#0C1E33] text-base mb-1">
                     {exame.cadeira}
                   </h3>
                   <p className="text-[#495D72] text-sm">{exame.codigo}</p>
@@ -338,7 +338,7 @@ export function ExamBoardView() {
 
       {/* Próximos Exames */}
       <div className="bg-white border border-[#CED8E5] rounded-lg p-6 mb-6">
-        <h3 className="text-lg font-semibold text-[#0C1E33] mb-4 flex items-center gap-2">
+        <h3 className="text-base font-semibold text-[#0C1E33] mb-4 flex items-center gap-2">
           <div className="w-1 h-6 bg-[#D7CE07] rounded"></div>
           Próximos 7 Dias
         </h3>
@@ -402,7 +402,7 @@ export function ExamBoardView() {
           
           return (
             <div key={epoca} className="bg-white border border-[#CED8E5] rounded-lg p-6">
-              <h3 className="text-lg font-semibold text-[#0C1E33] mb-4 flex items-center gap-2">
+              <h3 className="text-base font-semibold text-[#0C1E33] mb-4 flex items-center gap-2">
                 <div className={`w-1 h-6 rounded ${
                   epoca === "Normal" ? "bg-green-500" :
                   epoca === "Recurso" ? "bg-orange-500" :
@@ -434,7 +434,7 @@ export function ExamBoardView() {
         <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
           <div className="bg-white rounded-lg p-6 max-w-2xl w-full mx-4 max-h-[90vh] overflow-y-auto">
             <div className="flex items-center justify-between mb-4">
-              <h3 className="text-xl font-semibold text-[#0C1E33]">
+              <h3 className="text-base font-semibold text-[#0C1E33]">
                 {exameSelecionado.cadeira} - {exameSelecionado.tipo}
               </h3>
               <button
