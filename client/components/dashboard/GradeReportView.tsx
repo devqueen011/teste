@@ -355,7 +355,7 @@ export function GradeReportView() {
                   <tr key={cadeira.id} className="border-b border-[#CED8E5] hover:bg-[#F4F6F7]">
                     <td className="p-4">
                       <div>
-                        <p className="font-semibold text-[#0C1E33]">{cadeira.cadeira}</p>
+                        <p className="font-medium text-[#0C1E33] text-sm">{cadeira.cadeira}</p>
                         <p className="text-sm text-[#495D72]">{cadeira.codigo}</p>
                       </div>
                     </td>

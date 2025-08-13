@@ -248,7 +248,7 @@ export function ExamBoardView() {
               {/* Header */}
               <div className="flex items-start justify-between mb-4">
                 <div>
-                  <h3 className="font-semibold text-[#0C1E33] text-base mb-1">
+                  <h3 className="font-medium text-[#0C1E33] text-sm mb-1">
                     {exame.cadeira}
                   </h3>
                   <p className="text-[#495D72] text-sm">{exame.codigo}</p>
@@ -360,7 +360,7 @@ export function ExamBoardView() {
                       <CalendarDays className="w-6 h-6 text-[#D7CE07]" />
                     </div>
                     <div>
-                      <h4 className="font-semibold text-[#0C1E33] text-sm">
+                      <h4 className="font-medium text-[#0C1E33] text-xs">
                         {exame.cadeira}
                       </h4>
                       <p className="text-[#495D72] text-sm">

@@ -64,7 +64,7 @@ const trabalhosData: Trabalho[] = [
     tipoEntrega: "ficheiro",
     peso: 30,
     nota: 18,
-    feedback: "Excelente implementação! O código está bem estruturado e os comentários são claros. Apenas pequenos detalhes de otimização poderiam ser melhorados.",
+    feedback: "Excelente implementação! O c��digo está bem estruturado e os comentários são claros. Apenas pequenos detalhes de otimização poderiam ser melhorados.",
   },
   {
     id: 3,
@@ -283,7 +283,7 @@ export function HomeworksView() {
               <div className="flex items-start justify-between mb-4">
                 <div className="flex-1">
                   <div className="flex items-center gap-3 mb-2">
-                    <h3 className="font-semibold text-[#0C1E33] text-lg">
+                    <h3 className="font-medium text-[#0C1E33] text-sm">
                       {trabalho.titulo}
                     </h3>
                     <span
