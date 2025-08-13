@@ -8,6 +8,9 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import Schedule from "./pages/Schedule";
+import ExamBoard from "./pages/ExamBoard";
+import Homeworks from "./pages/Homeworks";
+import GradeReport from "./pages/GradeReport";
 import Test from "./pages/Test";
 import NotFound from "./pages/NotFound";
 
@@ -22,6 +25,9 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/schedule" element={<Schedule />} />
+          <Route path="/exam-board" element={<ExamBoard />} />
+          <Route path="/homeworks" element={<Homeworks />} />
+          <Route path="/grade-report" element={<GradeReport />} />
           <Route path="/test" element={<Test />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />

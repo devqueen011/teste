@@ -25,6 +25,9 @@ export function Sidebar({ activeItem = "dashboard" }: { activeItem?: string }) {
   const getActiveTab = () => {
     if (location.pathname === "/") return "Dashboard";
     if (location.pathname === "/schedule") return "Schedule";
+    if (location.pathname === "/exam-board") return "Exam Board";
+    if (location.pathname === "/homeworks") return "Homeworks";
+    if (location.pathname === "/grade-report") return "Grade Report";
     return "Dashboard";
   };
 
@@ -32,9 +35,9 @@ export function Sidebar({ activeItem = "dashboard" }: { activeItem?: string }) {
 
   const tabs = [
     { icon: Calendar, label: "Schedule", path: "/schedule" },
-    { icon: NotebookPen, label: "Exam Board", path: "#" },
-    { icon: ClipboardCheck, label: "Homeworks", path: "#" },
-    { icon: TrendingUp, label: "Grade Report", path: "#" },
+    { icon: NotebookPen, label: "Exam Board", path: "/exam-board" },
+    { icon: ClipboardCheck, label: "Homeworks", path: "/homeworks" },
+    { icon: TrendingUp, label: "Grade Report", path: "/grade-report" },
     { icon: Book, label: "Enrolled Courses", path: "#" },
     { icon: Archive, label: "Course Plan", path: "#" },
     { icon: CalendarCheck, label: "Attendance", path: "#" },
