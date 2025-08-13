@@ -376,7 +376,7 @@ export function PresencasView() {
                 <tr key={cadeira.id} className="border-b border-[#CED8E5] hover:bg-[#F4F6F7]">
                   <td className="p-4">
                     <div>
-                      <p className="font-semibold text-[#0C1E33]">{cadeira.nome}</p>
+                      <p className="font-medium text-[#0C1E33] text-sm">{cadeira.nome}</p>
                       <p className="text-sm text-[#495D72]">{cadeira.codigo} • {cadeira.professor}</p>
                     </div>
                   </td>
@@ -451,7 +451,7 @@ export function PresencasView() {
                     {getIconeEstado(presenca.estado)}
                   </div>
                   <div>
-                    <h4 className="font-semibold text-[#0C1E33] text-sm">
+                    <h4 className="font-medium text-[#0C1E33] text-xs">
                       {presenca.cadeira}
                     </h4>
                     <p className="text-[#495D72] text-sm">
