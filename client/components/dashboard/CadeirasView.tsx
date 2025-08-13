@@ -24,6 +24,7 @@ import {
   Save,
   X,
 } from "lucide-react";
+import { EditorApontamentos } from "./EditorApontamentos";
 
 interface Cadeira {
   id: number;
@@ -56,6 +57,7 @@ interface Anexo {
   tipo: "imagem" | "documento" | "codigo" | "link";
   url: string;
   tamanho?: string;
+  textoOCR?: string;
 }
 
 const cadeirasData: Cadeira[] = [
@@ -308,6 +310,7 @@ export function CadeirasView() {
     tipo: "nota" as const,
     importancia: "media" as const,
     tags: [] as string[],
+    anexos: [] as Anexo[],
   });
 
   const getCorImportancia = (importancia: string) => {
@@ -369,6 +372,7 @@ export function CadeirasView() {
       tipo: "nota",
       importancia: "media",
       tags: [],
+      anexos: [],
     });
   };
 
