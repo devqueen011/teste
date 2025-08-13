@@ -618,13 +618,24 @@ export function CadeirasView() {
     return (
       <div className="p-6">
         <div className="mb-6">
-          <h1 className="text-2xl font-semibold text-[#0C1E33] flex items-center gap-3 mb-4">
-            <Book className="w-6 h-6 text-[#D7CE07]" />
-            Cadeiras Inscritas
-          </h1>
-          <p className="text-[#495D72]">
-            Selecione uma cadeira para ver e gerir os seus apontamentos
-          </p>
+          <div className="flex items-center justify-between mb-4">
+            <div>
+              <h1 className="text-2xl font-semibold text-[#0C1E33] flex items-center gap-3 mb-2">
+                <Book className="w-6 h-6 text-[#D7CE07]" />
+                Cadeiras Inscritas
+              </h1>
+              <p className="text-[#495D72]">
+                Selecione uma cadeira para ver e gerir os seus apontamentos
+              </p>
+            </div>
+            <button
+              onClick={() => setMostrarDemo(!mostrarDemo)}
+              className="px-4 py-2 bg-[#0C1E33] text-white rounded-md hover:bg-[#0C1E33]/90 text-sm font-medium flex items-center gap-2"
+            >
+              <FileText className="w-4 h-4" />
+              {mostrarDemo ? "Ocultar" : "Ver"} Guia de Digitalização
+            </button>
+          </div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
