@@ -154,9 +154,9 @@ export function EditorApontamentos({
   const renderMarkdown = (texto: string) => {
     // Renderização básica de Markdown
     return texto
-      .replace(/^# (.*$)/gm, '<h1 class="text-2xl font-bold mb-4 text-gray-900">$1</h1>')
-      .replace(/^## (.*$)/gm, '<h2 class="text-xl font-semibold mb-3 text-gray-800">$1</h2>')
-      .replace(/^### (.*$)/gm, '<h3 class="text-lg font-medium mb-2 text-gray-700">$1</h3>')
+      .replace(/^# (.*$)/gm, '<h1 class="text-lg font-bold mb-4 text-gray-900">$1</h1>')
+      .replace(/^## (.*$)/gm, '<h2 class="text-base font-semibold mb-3 text-gray-800">$1</h2>')
+      .replace(/^### (.*$)/gm, '<h3 class="text-sm font-medium mb-2 text-gray-700">$1</h3>')
       .replace(/\*\*(.*?)\*\*/g, '<strong class="font-semibold">$1</strong>')
       .replace(/\*(.*?)\*/g, '<em class="italic">$1</em>')
       .replace(/`(.*?)`/g, '<code class="bg-gray-100 px-1 py-0.5 rounded text-sm font-mono">$1</code>')
