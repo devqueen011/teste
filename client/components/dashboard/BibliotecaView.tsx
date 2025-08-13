@@ -351,7 +351,7 @@ export function BibliotecaView() {
               >
                 <div className="flex items-start justify-between mb-4">
                   <div className="flex-1">
-                    <h3 className="font-semibold text-[#0C1E33] text-sm mb-2 line-clamp-2">
+                    <h3 className="font-medium text-[#0C1E33] text-xs mb-2 line-clamp-2">
                       {livro.titulo}
                     </h3>
                     <p className="text-[#495D72] text-sm mb-1">{livro.autor}</p>
@@ -417,7 +417,7 @@ export function BibliotecaView() {
                     <div key={emprestimo.id} className="border border-[#CED8E5] rounded-lg p-4">
                       <div className="flex items-start justify-between mb-3">
                         <div className="flex-1">
-                          <h4 className="font-semibold text-[#0C1E33] text-sm mb-1">
+                          <h4 className="font-medium text-[#0C1E33] text-xs mb-1">
                             {emprestimo.titulo}
                           </h4>
                           <p className="text-[#495D72] text-sm">{emprestimo.autor}</p>
@@ -514,7 +514,7 @@ export function BibliotecaView() {
                   <div key={reserva.id} className="border border-[#CED8E5] rounded-lg p-4">
                     <div className="flex items-start justify-between mb-3">
                       <div>
-                        <h4 className="font-semibold text-[#0C1E33] text-sm mb-1">
+                        <h4 className="font-medium text-[#0C1E33] text-xs mb-1">
                           {reserva.titulo}
                         </h4>
                         <p className="text-[#495D72] text-sm">{reserva.autor}</p>
@@ -568,7 +568,7 @@ export function BibliotecaView() {
               >
                 <div className="flex items-start justify-between mb-4">
                   <div className="flex-1">
-                    <h3 className="font-semibold text-[#0C1E33] text-sm mb-2">
+                    <h3 className="font-medium text-[#0C1E33] text-xs mb-2">
                       {livro.titulo}
                     </h3>
                     <p className="text-[#495D72] text-sm mb-1">{livro.autor}</p>
