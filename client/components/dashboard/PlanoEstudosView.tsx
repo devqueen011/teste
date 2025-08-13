@@ -300,7 +300,7 @@ export function PlanoEstudosView() {
       {/* Header */}
       <div className="mb-6">
         <div className="flex items-center justify-between mb-4">
-          <h1 className="text-xl font-semibold text-[#0C1E33] flex items-center gap-3">
+          <h1 className="text-lg font-semibold text-[#0C1E33] flex items-center gap-3">
             <Archive className="w-5 h-5 text-[#D7CE07]" />
             Plano de Estudos
           </h1>
@@ -332,7 +332,7 @@ export function PlanoEstudosView() {
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6 text-center">
           <Target className="w-8 h-8 text-[#D7CE07] mx-auto mb-3" />
           <h3 className="text-sm font-medium text-[#495D72] mb-2">Progresso ECTS</h3>
-          <p className="text-xl font-bold text-[#0C1E33]">
+          <p className="text-lg font-bold text-[#0C1E33]">
             {estatisticas.ectsCompletos}/{estatisticas.totalEcts}
           </p>
           <div className="w-full bg-gray-200 rounded-full h-2 mt-2">
@@ -347,7 +347,7 @@ export function PlanoEstudosView() {
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6 text-center">
           <BookOpen className="w-8 h-8 text-green-600 mx-auto mb-3" />
           <h3 className="text-sm font-medium text-[#495D72] mb-2">Cadeiras Completas</h3>
-          <p className="text-xl font-bold text-[#0C1E33]">
+          <p className="text-lg font-bold text-[#0C1E33]">
             {estatisticas.cadeirasCompletas}/{estatisticas.totalCadeiras}
           </p>
           <div className="w-full bg-gray-200 rounded-full h-2 mt-2">
@@ -362,7 +362,7 @@ export function PlanoEstudosView() {
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6 text-center">
           <Award className="w-8 h-8 text-blue-600 mx-auto mb-3" />
           <h3 className="text-sm font-medium text-[#495D72] mb-2">Média Atual</h3>
-          <p className="text-xl font-bold text-[#0C1E33]">
+          <p className="text-lg font-bold text-[#0C1E33]">
             {estatisticas.mediaConcluidas.toFixed(1)}
           </p>
           <p className="text-xs text-[#495D72] mt-1">valores (0-20)</p>
@@ -371,7 +371,7 @@ export function PlanoEstudosView() {
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6 text-center">
           <TrendingUp className="w-8 h-8 text-purple-600 mx-auto mb-3" />
           <h3 className="text-sm font-medium text-[#495D72] mb-2">Ano Atual</h3>
-          <p className="text-xl font-bold text-[#0C1E33]">1º Ano</p>
+          <p className="text-lg font-bold text-[#0C1E33]">1º Ano</p>
           <p className="text-xs text-[#495D72] mt-1">2º Semestre</p>
         </div>
       </div>
@@ -468,7 +468,7 @@ export function PlanoEstudosView() {
               </h3>
               <button
                 onClick={() => setCadeiraSelecionada(null)}
-                className="text-[#495D72] hover:text-[#0C1E33] text-xl"
+                className="text-[#495D72] hover:text-[#0C1E33] text-lg"
               >
                 ×
               </button>

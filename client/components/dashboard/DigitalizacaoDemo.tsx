@@ -167,7 +167,7 @@ Protocolos:
     <div className="space-y-6">
       {/* Header */}
       <div className="bg-gradient-to-r from-[#D7CE07]/10 to-[#D7CE07]/5 border border-[#D7CE07]/20 rounded-lg p-6">
-        <h3 className="text-xl font-semibold text-[#0C1E33] mb-3 flex items-center gap-2">
+        <h3 className="text-lg font-semibold text-[#0C1E33] mb-3 flex items-center gap-2">
           <Scan className="w-6 h-6 text-[#D7CE07]" />
           Digitalização de Documentos com OCR
         </h3>

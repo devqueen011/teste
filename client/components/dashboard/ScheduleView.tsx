@@ -309,7 +309,7 @@ export function ScheduleView() {
       {/* Secção do Header */}
       <div className="mb-6">
         <div className="flex items-center justify-between mb-4">
-          <h1 className="text-xl font-semibold text-[#0C1E33] flex items-center gap-3">
+          <h1 className="text-lg font-semibold text-[#0C1E33] flex items-center gap-3">
             <Calendar className="w-5 h-5 text-[#D7CE07]" />
             Horário de Aulas
           </h1>
@@ -522,25 +522,25 @@ export function ScheduleView() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
             <div className="text-center">
               <h4 className="text-sm font-medium text-[#495D72] mb-1">Total de Horas/Semana</h4>
-              <p className="text-xl font-bold text-[#0C1E33]">
+              <p className="text-lg font-bold text-[#0C1E33]">
                 {dadosHorarioState.reduce((total, item) => total + item.duration, 0)}h
               </p>
             </div>
             <div className="text-center">
               <h4 className="text-sm font-medium text-[#495D72] mb-1">Cadeiras Diferentes</h4>
-              <p className="text-xl font-bold text-[#0C1E33]">
+              <p className="text-lg font-bold text-[#0C1E33]">
                 {new Set(dadosHorarioState.map(item => item.code)).size}
               </p>
             </div>
             <div className="text-center">
               <h4 className="text-sm font-medium text-[#495D72] mb-1">Professores</h4>
-              <p className="text-xl font-bold text-[#0C1E33]">
+              <p className="text-lg font-bold text-[#0C1E33]">
                 {new Set(dadosHorarioState.map(item => item.professor)).size}
               </p>
             </div>
             <div className="text-center">
               <h4 className="text-sm font-medium text-[#495D72] mb-1">Laboratórios</h4>
-              <p className="text-xl font-bold text-[#0C1E33]">
+              <p className="text-lg font-bold text-[#0C1E33]">
                 {dadosHorarioState.filter(item => item.location.includes("Laboratório")).length}
               </p>
             </div>

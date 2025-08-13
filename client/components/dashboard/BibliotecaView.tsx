@@ -267,7 +267,7 @@ export function BibliotecaView() {
       {/* Header */}
       <div className="mb-6">
         <div className="flex items-center justify-between mb-4">
-          <h1 className="text-xl font-semibold text-[#0C1E33] flex items-center gap-3">
+          <h1 className="text-lg font-semibold text-[#0C1E33] flex items-center gap-3">
             <Book className="w-5 h-5 text-[#D7CE07]" />
             Biblioteca Digital
           </h1>
@@ -610,7 +610,7 @@ export function BibliotecaView() {
               </h3>
               <button
                 onClick={() => setLivroSelecionado(null)}
-                className="text-[#495D72] hover:text-[#0C1E33] text-xl"
+                className="text-[#495D72] hover:text-[#0C1E33] text-lg"
               >
                 ×
               </button>

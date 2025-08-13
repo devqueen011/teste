@@ -12,8 +12,8 @@ export function MainContent() {
         </div>
         {/* Welcome Message */}
         <div className="flex items-center gap-2 mb-6">
-          <span className="text-xl">👋</span>
-          <h1 className="text-[#0C1E33] text-xl font-normal">
+          <span className="text-lg">👋</span>
+          <h1 className="text-[#0C1E33] text-lg font-normal">
             Bem-vindo ao seu painel académico!
           </h1>
         </div>

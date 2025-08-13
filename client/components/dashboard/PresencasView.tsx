@@ -291,7 +291,7 @@ export function PresencasView() {
       {/* Header */}
       <div className="mb-6">
         <div className="flex items-center justify-between mb-4">
-          <h1 className="text-xl font-semibold text-[#0C1E33] flex items-center gap-3">
+          <h1 className="text-lg font-semibold text-[#0C1E33] flex items-center gap-3">
             <CalendarCheck className="w-5 h-5 text-[#D7CE07]" />
             Controlo de Presenças
           </h1>
@@ -497,7 +497,7 @@ export function PresencasView() {
               </h3>
               <button
                 onClick={() => setCadeiraSelecionada(null)}
-                className="text-[#495D72] hover:text-[#0C1E33] text-xl"
+                className="text-[#495D72] hover:text-[#0C1E33] text-lg"
               >
                 ×
               </button>
