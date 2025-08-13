@@ -264,7 +264,7 @@ int partition(vector<int>& arr, int low, int high) {
 - Eliminação de dependências parciais
 - Todos os atributos não-chave devem depender completamente da chave primária
 
-### 3ª Forma Normal (3NF)
+### 3�� Forma Normal (3NF)
 - Deve estar em 2NF
 - Eliminação de dependências transitivas
 - Nenhum atributo não-chave deve depender de outro atributo não-chave
@@ -286,13 +286,248 @@ int partition(vector<int>& arr, int low, int high) {
 | ID_Projeto | Nome_Projeto |
 
 **Funcionario_Projetos:**
-| ID_Funcionario | ID_Projeto |`,
+| ID_Funcionario | ID_Projeto |
+
+## Notas Manuscritas Digitalizadas
+
+**Texto digitalizado de apontamentos_aula_bd.jpg:**
+
+Dependências funcionais:
+- ID → Nome, Departamento
+- Departamento → Chefe_Departamento
+- Projeto → Descrição_Projeto
+
+Passos de normalização:
+1. Identificar dependências
+2. Eliminar grupos repetitivos
+3. Criar tabelas separadas
+4. Estabelecer relações
+
+**Professor enfatizou:** "A normalização reduz redundância mas pode aumentar complexidade de queries"`,
     tipo: "resumo",
     importancia: "alta",
-    tags: ["Normalização", "Modelo Relacional", "BD", "Teoria"],
+    tags: ["Normalização", "Modelo Relacional", "BD", "Teoria", "Aula"],
     dataCriacao: "2024-01-15",
     dataModificacao: "2024-01-16",
-    anexos: [],
+    anexos: [
+      {
+        id: 10,
+        nome: "apontamentos_aula_bd.jpg",
+        tipo: "imagem",
+        url: "/uploads/apontamentos_aula_bd.jpg",
+        tamanho: "2.1 MB",
+        textoOCR: `Dependências funcionais:
+- ID → Nome, Departamento
+- Departamento → Chefe_Departamento
+- Projeto → Descrição_Projeto
+
+Passos de normalização:
+1. Identificar dependências
+2. Eliminar grupos repetitivos
+3. Criar tabelas separadas
+4. Estabelecer relações
+
+Professor enfatizou: "A normalização reduz redundância mas pode aumentar complexidade de queries"`
+      }
+    ],
+    favorito: true,
+  },
+  {
+    id: 4,
+    cadeiraId: 1,
+    titulo: "Resumo da Aula - Herança em Java",
+    conteudo: `# Herança em Java - Aula 15
+
+## Conceitos Principais
+
+### Definição
+A herança permite que uma classe (subclasse) herde atributos e métodos de outra classe (superclasse).
+
+### Palavra-chave extends
+\`\`\`java
+public class Estudante extends Pessoa {
+    private String matricula;
+    private String curso;
+
+    public Estudante(String nome, int idade, String matricula, String curso) {
+        super(nome, idade); // Chama construtor da superclasse
+        this.matricula = matricula;
+        this.curso = curso;
+    }
+}
+\`\`\`
+
+### Override de Métodos
+- Redefinir comportamento de métodos herdados
+- Usar @Override para garantir correção
+- super.metodo() para chamar versão da superclasse
+
+## Vantagens da Herança
+1. **Reutilização de código**
+2. **Extensibilidade**
+3. **Polimorfismo**
+4. **Manutenibilidade**
+
+## Cuidados
+- Java só suporta herança simples
+- Preferir composição quando apropriado
+- Evitar hierarquias muito profundas
+
+**Texto digitalizado de exercicios_heranca.pdf:**
+
+Exercício 1: Criar hierarquia Animal → Mamífero → Cão
+- Animal: nome, idade, som()
+- Mamífero: tipoPelo, amamentar()
+- Cão: raca, latir()
+
+Exercício 2: Sistema de Funcionários
+- Pessoa: nome, cpf
+- Funcionario: salario, cargo
+- Gerente: bonus, equipe[]`,
+    tipo: "resumo",
+    importancia: "alta",
+    tags: ["Java", "Herança", "POO", "Resumo", "Aula"],
+    dataCriacao: "2024-01-22",
+    dataModificacao: "2024-01-22",
+    anexos: [
+      {
+        id: 11,
+        nome: "exercicios_heranca.pdf",
+        tipo: "documento",
+        url: "/uploads/exercicios_heranca.pdf",
+        tamanho: "856 KB",
+        textoOCR: `Exercício 1: Criar hierarquia Animal → Mamífero → Cão
+- Animal: nome, idade, som()
+- Mamífero: tipoPelo, amamentar()
+- Cão: raca, latir()
+
+Exercício 2: Sistema de Funcionários
+- Pessoa: nome, cpf
+- Funcionario: salario, cargo
+- Gerente: bonus, equipe[]`
+      },
+      {
+        id: 12,
+        nome: "diagrama_heranca.jpg",
+        tipo: "imagem",
+        url: "/uploads/diagrama_heranca.jpg",
+        tamanho: "1.8 MB",
+        textoOCR: `Diagrama UML - Herança:
+
+[Pessoa]
+  ↑
+[Funcionario]
+  ↑
+[Gerente]
+
+Relação "is-a": Gerente é um Funcionario é uma Pessoa`
+      }
+    ],
+    favorito: false,
+  },
+  {
+    id: 5,
+    cadeiraId: 2,
+    titulo: "Notas de Estudo - Árvores Binárias de Pesquisa",
+    conteudo: `# Árvores Binárias de Pesquisa (BST)
+
+## Propriedades Fundamentais
+
+### Definição
+Uma BST é uma árvore binária onde:
+- Todos os valores na subárvore esquerda são **menores** que o nó raiz
+- Todos os valores na subárvore direita são **maiores** que o nó raiz
+- Ambas as subárvores são também BSTs
+
+### Operações Principais
+
+#### Inserção
+1. Começar na raiz
+2. Se valor < nó atual → ir para esquerda
+3. Se valor > nó atual → ir para direita
+4. Inserir quando encontrar posição vazia
+
+#### Pesquisa
+- Complexidade: O(h) onde h é a altura da árvore
+- Melhor caso: O(log n) - árvore balanceada
+- Pior caso: O(n) - árvore degenerada
+
+#### Remoção
+**Três casos:**
+1. **Nó folha**: simplesmente remover
+2. **Nó com um filho**: substituir pelo filho
+3. **Nó com dois filhos**: substituir pelo sucessor in-order
+
+## Implementação em C++
+
+\`\`\`cpp
+struct No {
+    int valor;
+    No* esquerda;
+    No* direita;
+
+    No(int v) : valor(v), esquerda(nullptr), direita(nullptr) {}
+};
+
+class BST {
+private:
+    No* raiz;
+
+    No* inserir(No* no, int valor) {
+        if (no == nullptr) return new No(valor);
+
+        if (valor < no->valor)
+            no->esquerda = inserir(no->esquerda, valor);
+        else if (valor > no->valor)
+            no->direita = inserir(no->direita, valor);
+
+        return no;
+    }
+};
+\`\`\`
+
+**Texto digitalizado de apontamentos_mao_bst.jpg:**
+
+Exemplo prático BST:
+Inserir sequência: 50, 30, 70, 20, 40, 60, 80
+
+       50
+      /  \\
+    30    70
+   / \\   / \\
+  20 40 60 80
+
+Traversal In-Order: 20, 30, 40, 50, 60, 70, 80 (ordenado!)
+
+Altura = 3
+Balanceamento: OK (diferença ≤ 1)`,
+    tipo: "nota",
+    importancia: "critica",
+    tags: ["Árvores", "BST", "Estruturas de Dados", "C++", "Algoritmos"],
+    dataCriacao: "2024-01-20",
+    dataModificacao: "2024-01-21",
+    anexos: [
+      {
+        id: 13,
+        nome: "apontamentos_mao_bst.jpg",
+        tipo: "imagem",
+        url: "/uploads/apontamentos_mao_bst.jpg",
+        tamanho: "3.2 MB",
+        textoOCR: `Exemplo prático BST:
+Inserir sequência: 50, 30, 70, 20, 40, 60, 80
+
+       50
+      /  \\
+    30    70
+   / \\   / \\
+  20 40 60 80
+
+Traversal In-Order: 20, 30, 40, 50, 60, 70, 80 (ordenado!)
+
+Altura = 3
+Balanceamento: OK (diferença ≤ 1)`
+      }
+    ],
     favorito: true,
   },
 ];
