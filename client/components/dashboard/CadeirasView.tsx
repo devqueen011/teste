@@ -607,21 +607,13 @@ export function CadeirasView() {
               </div>
             </div>
 
-            <div>
-              <label className="block text-sm font-medium text-[#0C1E33] mb-2">
-                Conteúdo
-              </label>
-              <textarea
-                value={novoApontamento.conteudo}
-                onChange={(e) => setNovoApontamento({...novoApontamento, conteudo: e.target.value})}
-                rows={12}
-                className="w-full px-3 py-2 border border-[#CED8E5] rounded-md text-sm font-mono"
-                placeholder="Escreva o conteúdo do apontamento... (Suporta Markdown)"
-              />
-              <p className="text-xs text-[#495D72] mt-2">
-                Suporta formatação Markdown. Use ``` para blocos de código.
-              </p>
-            </div>
+            {/* Editor Avançado */}
+            <EditorApontamentos
+              conteudo={novoApontamento.conteudo}
+              onConteudoChange={(conteudo) => setNovoApontamento({...novoApontamento, conteudo})}
+              anexos={novoApontamento.anexos}
+              onAnexosChange={(anexos) => setNovoApontamento({...novoApontamento, anexos})}
+            />
 
             <div className="flex justify-end gap-3">
               <button
