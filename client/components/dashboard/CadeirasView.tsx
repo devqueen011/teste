@@ -620,8 +620,8 @@ export function CadeirasView() {
         <div className="mb-6">
           <div className="flex items-center justify-between mb-4">
             <div>
-              <h1 className="text-2xl font-semibold text-[#0C1E33] flex items-center gap-3 mb-2">
-                <Book className="w-6 h-6 text-[#D7CE07]" />
+              <h1 className="text-xl font-semibold text-[#0C1E33] flex items-center gap-3 mb-2">
+                <Book className="w-5 h-5 text-[#D7CE07]" />
                 Cadeiras Inscritas
               </h1>
               <p className="text-[#495D72]">
@@ -691,23 +691,23 @@ export function CadeirasView() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             <div className="text-center">
               <h4 className="text-sm font-medium text-[#495D72] mb-2">Total de Apontamentos</h4>
-              <p className="text-2xl font-bold text-[#0C1E33]">
+              <p className="text-xl font-bold text-[#0C1E33]">
                 {cadeirasData.reduce((total, cadeira) => total + cadeira.totalApontamentos, 0)}
               </p>
             </div>
             <div className="text-center">
               <h4 className="text-sm font-medium text-[#495D72] mb-2">Cadeiras Ativas</h4>
-              <p className="text-2xl font-bold text-[#0C1E33]">{cadeirasData.length}</p>
+              <p className="text-xl font-bold text-[#0C1E33]">{cadeirasData.length}</p>
             </div>
             <div className="text-center">
               <h4 className="text-sm font-medium text-[#495D72] mb-2">Média por Cadeira</h4>
-              <p className="text-2xl font-bold text-[#0C1E33]">
+              <p className="text-xl font-bold text-[#0C1E33]">
                 {Math.round(cadeirasData.reduce((total, cadeira) => total + cadeira.totalApontamentos, 0) / cadeirasData.length)}
               </p>
             </div>
             <div className="text-center">
               <h4 className="text-sm font-medium text-[#495D72] mb-2">Total ECTS</h4>
-              <p className="text-2xl font-bold text-[#0C1E33]">
+              <p className="text-xl font-bold text-[#0C1E33]">
                 {cadeirasData.reduce((total, cadeira) => total + cadeira.ects, 0)}
               </p>
             </div>
@@ -732,7 +732,7 @@ export function CadeirasView() {
             </button>
             <div className={`w-6 h-6 ${cadeiraSelecionada.cor} rounded-full`}></div>
             <div>
-              <h1 className="text-2xl font-semibold text-[#0C1E33]">
+              <h1 className="text-xl font-semibold text-[#0C1E33]">
                 {cadeiraSelecionada.nome}
               </h1>
               <p className="text-[#495D72]">

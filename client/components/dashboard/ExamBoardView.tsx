@@ -191,8 +191,8 @@ export function ExamBoardView() {
       {/* Header Section */}
       <div className="mb-6">
         <div className="flex items-center justify-between mb-4">
-          <h1 className="text-2xl font-semibold text-[#0C1E33] flex items-center gap-3">
-            <FileText className="w-6 h-6 text-[#D7CE07]" />
+          <h1 className="text-xl font-semibold text-[#0C1E33] flex items-center gap-3">
+            <FileText className="w-5 h-5 text-[#D7CE07]" />
             Calendário de Exames
           </h1>
           <div className="flex items-center gap-3">
