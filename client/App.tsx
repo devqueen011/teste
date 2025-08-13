@@ -11,6 +11,7 @@ import Schedule from "./pages/Schedule";
 import ExamBoard from "./pages/ExamBoard";
 import Homeworks from "./pages/Homeworks";
 import GradeReport from "./pages/GradeReport";
+import Cadeiras from "./pages/Cadeiras";
 import Test from "./pages/Test";
 import NotFound from "./pages/NotFound";
 
@@ -28,7 +29,7 @@ const App = () => (
           <Route path="/exames" element={<ExamBoard />} />
           <Route path="/trabalhos" element={<Homeworks />} />
           <Route path="/notas" element={<GradeReport />} />
-          <Route path="/cadeiras" element={<Index />} />
+          <Route path="/cadeiras" element={<Cadeiras />} />
           <Route path="/test" element={<Test />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
