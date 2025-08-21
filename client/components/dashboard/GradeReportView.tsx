@@ -267,8 +267,8 @@ export function GradeReportView() {
       {/* Header Section */}
       <div className="mb-6">
         <div className="flex items-center justify-between mb-4">
-          <h1 className="text-base font-semibold text-[#0C1E33] flex items-center gap-3">
-            <BarChart3 className="w-5 h-5 text-[#D7CE07]" />
+          <h1 className="text-sm font-medium text-gray-800 flex items-center gap-3">
+            <BarChart3 className="w-4 h-4 text-gray-600" />
             Pauta de Notas
           </h1>
           <div className="flex items-center gap-3">
