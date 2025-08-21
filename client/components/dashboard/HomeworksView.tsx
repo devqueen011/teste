@@ -154,15 +154,15 @@ export function HomeworksView() {
   const getCorEstado = (estado: string) => {
     switch (estado) {
       case "pendente":
-        return "text-[#D7CE07] bg-[#D7CE07]/10";
+        return "text-black bg-yellow-100";
       case "entregue":
-        return "text-blue-600 bg-blue-50";
+        return "text-black bg-blue-100";
       case "atrasado":
-        return "text-red-600 bg-red-50";
+        return "text-black bg-red-100";
       case "avaliado":
-        return "text-green-600 bg-green-50";
+        return "text-black bg-green-100";
       default:
-        return "text-gray-600 bg-gray-50";
+        return "text-black bg-gray-100";
     }
   };
 
