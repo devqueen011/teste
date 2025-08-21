@@ -239,10 +239,10 @@ export function GradeReportView() {
 
   const getCorNota = (nota: string | number) => {
     const notaNum = typeof nota === 'string' ? parseInt(nota) : nota;
-    if (notaNum >= 17) return "text-green-600 bg-green-50";
-    if (notaNum >= 14) return "text-blue-600 bg-blue-50";
-    if (notaNum >= 10) return "text-yellow-600 bg-yellow-50";
-    return "text-red-600 bg-red-50";
+    if (notaNum >= 17) return "text-green-500 bg-green-100";
+    if (notaNum >= 14) return "text-blue-400 bg-blue-100";
+    if (notaNum >= 10) return "text-amber-400 bg-amber-100";
+    return "text-red-400 bg-red-100";
   };
 
   const getTendencia = (pontosGrade: number) => {
@@ -252,9 +252,9 @@ export function GradeReportView() {
   };
 
   const getCorPresencas = (presencas: number) => {
-    if (presencas >= 90) return "text-green-600 bg-green-50";
-    if (presencas >= 75) return "text-yellow-600 bg-yellow-50";
-    return "text-red-600 bg-red-50";
+    if (presencas >= 90) return "text-green-500 bg-green-100";
+    if (presencas >= 75) return "text-amber-400 bg-amber-100";
+    return "text-red-400 bg-red-100";
   };
 
   const getStatusCadeira = (nota: number) => {
