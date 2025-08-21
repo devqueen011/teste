@@ -41,7 +41,7 @@ export function MainContent() {
         <div className="flex items-center justify-between mb-6">
           <div className="flex items-center gap-3">
             <Book className="w-5 h-5 text-[#0C1E33]" />
-            <h2 className="text-[#0C1E33] text-lg font-medium">
+            <h2 className="text-[#0C1E33] text-base font-medium">
               Cadeiras Inscritas
             </h2>
           </div>
