@@ -25,11 +25,11 @@ interface EventModalProps {
 }
 
 const colors = [
-  { name: "Light Blue", value: "bg-[#E6F2FF]" },
-  { name: "Soft Yellow", value: "bg-[#FFF9E6]" },
-  { name: "Light Gray", value: "bg-[#F8F9FA]" },
-  { name: "Pale Blue", value: "bg-[#F0F6FF]" },
-  { name: "Cream", value: "bg-[#FEFBF3]" },
+  { name: "Light Blue", value: "bg-blue-100 text-black" },
+  { name: "Soft Yellow", value: "bg-yellow-100 text-black" },
+  { name: "Light Gray", value: "bg-gray-100 text-black" },
+  { name: "Pale Blue", value: "bg-cyan-100 text-black" },
+  { name: "Cream", value: "bg-orange-100 text-black" },
 ];
 
 export function EventModal({
@@ -48,7 +48,7 @@ export function EventModal({
     time: "",
     location: "",
     day: selectedDay || "Monday",
-    color: "bg-[#E6F2FF]",
+    color: "bg-blue-100 text-black",
     startHour: selectedTime || 9,
     duration: 1.5,
   });
