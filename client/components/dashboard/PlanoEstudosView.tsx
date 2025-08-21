@@ -364,7 +364,7 @@ export function PlanoEstudosView() {
         </div>
 
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6 text-center">
-          <Award className="w-8 h-8 text-blue-600 mx-auto mb-3" />
+          <Award className="w-8 h-8 text-blue-500 mx-auto mb-3" />
           <h3 className="text-sm font-medium text-[#495D72] mb-2">Média Atual</h3>
           <p className="text-lg font-bold text-[#0C1E33]">
             {estatisticas.mediaConcluidas.toFixed(1)}
@@ -373,7 +373,7 @@ export function PlanoEstudosView() {
         </div>
 
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6 text-center">
-          <TrendingUp className="w-8 h-8 text-purple-600 mx-auto mb-3" />
+          <TrendingUp className="w-8 h-8 text-blue-500 mx-auto mb-3" />
           <h3 className="text-sm font-medium text-[#495D72] mb-2">Ano Atual</h3>
           <p className="text-lg font-bold text-[#0C1E33]">1º Ano</p>
           <p className="text-xs text-[#495D72] mt-1">2º Semestre</p>
