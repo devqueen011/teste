@@ -135,13 +135,13 @@ export function ExamBoardView() {
   const getCorEstado = (estado: string) => {
     switch (estado) {
       case "agendado":
-        return "text-[#D7CE07] bg-[#D7CE07]/10";
+        return "text-black bg-yellow-100";
       case "concluido":
-        return "text-green-600 bg-green-50";
+        return "text-black bg-green-100";
       case "em-curso":
-        return "text-blue-600 bg-blue-50";
+        return "text-black bg-blue-100";
       default:
-        return "text-gray-600 bg-gray-50";
+        return "text-black bg-gray-100";
     }
   };
 
