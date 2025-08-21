@@ -381,23 +381,23 @@ export function PresencasView() {
                     </div>
                   </td>
                   <td className="p-4 text-center">
-                    <span className="text-[#0C1E33] font-medium">{cadeira.totalAulas}</span>
+                    <span className="text-gray-600 text-sm font-normal">{cadeira.totalAulas}</span>
                   </td>
                   <td className="p-4 text-center">
-                    <span className="text-green-600 font-medium">{cadeira.presencas}</span>
+                    <span className="text-green-400 text-sm font-normal">{cadeira.presencas}</span>
                   </td>
                   <td className="p-4 text-center">
-                    <span className="text-red-600 font-medium">{cadeira.faltas}</span>
+                    <span className="text-red-400 text-sm font-normal">{cadeira.faltas}</span>
                   </td>
                   <td className="p-4 text-center">
-                    <span className="text-blue-600 font-medium">{cadeira.faltasJustificadas}</span>
+                    <span className="text-blue-400 text-sm font-normal">{cadeira.faltasJustificadas}</span>
                   </td>
                   <td className="p-4 text-center">
                     <div className="flex flex-col items-center">
-                      <span className={`font-semibold ${
-                        cadeira.percentualPresencas >= 90 ? "text-green-600" :
-                        cadeira.percentualPresencas >= 75 ? "text-orange-600" :
-                        "text-red-600"
+                      <span className={`text-sm font-normal ${
+                        cadeira.percentualPresencas >= 90 ? "text-green-400" :
+                        cadeira.percentualPresencas >= 75 ? "text-amber-400" :
+                        "text-red-400"
                       }`}>
                         {cadeira.percentualPresencas.toFixed(1)}%
                       </span>
