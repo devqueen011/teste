@@ -319,7 +319,10 @@ export function PlanoEstudosView() {
               <Filter className="w-3.5 h-3.5" />
               Filtrar
             </button>
-            <button className="flex items-center gap-2 px-3 py-1.5 bg-blue-500 text-white rounded-md hover:bg-blue-600 text-sm font-medium">
+            <button
+              onClick={() => setMostrarAgendamento(true)}
+              className="flex items-center gap-2 px-3 py-1.5 bg-blue-500 text-white rounded-md hover:bg-blue-600 text-sm font-medium"
+            >
               <Plus className="w-3.5 h-3.5" />
               Agendar Estudo
             </button>
