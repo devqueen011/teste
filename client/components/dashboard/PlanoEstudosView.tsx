@@ -246,6 +246,7 @@ export function PlanoEstudosView() {
   const [anoSelecionado, setAnoSelecionado] = useState<number | null>(null);
   const [filtroTipo, setFiltroTipo] = useState("todas");
   const [cadeiraSelecionada, setCadeiraSelecionada] = useState<CadeiraPlano | null>(null);
+  const [mostrarAgendamento, setMostrarAgendamento] = useState(false);
 
   const getCorEstado = (estado: string) => {
     switch (estado) {
