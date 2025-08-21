@@ -9,7 +9,7 @@ export function Header() {
           <Search className="w-5 h-5 text-[#495D72]" />
           <input
             type="text"
-            placeholder="Search"
+            placeholder="Pesquisar"
             className="bg-transparent text-[#495D72] text-[12px] flex-1 outline-none placeholder:text-[#495D72]"
           />
         </div>
