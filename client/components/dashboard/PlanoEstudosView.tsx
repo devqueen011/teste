@@ -301,7 +301,7 @@ export function PlanoEstudosView() {
       <div className="mb-6">
         <div className="flex items-center justify-between mb-4">
           <h1 className="text-lg font-semibold text-[#0C1E33] flex items-center gap-3">
-            <Archive className="w-5 h-5 text-[#D7CE07]" />
+            <BookOpen className="w-5 h-5 text-blue-500" />
             Plano de Estudos
           </h1>
           <div className="flex items-center gap-3">
