@@ -564,6 +564,86 @@ export function PlanoEstudosView() {
           </div>
         </div>
       )}
+
+      {/* Modal de Agendamento de Estudo */}
+      {mostrarAgendamento && (
+        <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+          <div className="bg-white rounded-lg p-6 max-w-md w-full mx-4">
+            <div className="flex items-center justify-between mb-4">
+              <h3 className="text-lg font-semibold text-[#0C1E33]">Agendar Sessão de Estudo</h3>
+              <button
+                onClick={() => setMostrarAgendamento(false)}
+                className="text-[#495D72] hover:text-[#0C1E33] text-xl"
+              >
+                ×
+              </button>
+            </div>
+
+            <div className="space-y-4">
+              <div>
+                <label className="block text-sm font-medium text-[#0C1E33] mb-2">
+                  Cadeira
+                </label>
+                <select className="w-full px-3 py-2 border border-[#CED8E5] rounded-md text-sm">
+                  <option>Selecionar cadeira...</option>
+                  <option>Programação II</option>
+                  <option>Estruturas de Dados</option>
+                  <option>Bases de Dados</option>
+                </select>
+              </div>
+
+              <div>
+                <label className="block text-sm font-medium text-[#0C1E33] mb-2">
+                  Data e Hora
+                </label>
+                <input
+                  type="datetime-local"
+                  className="w-full px-3 py-2 border border-[#CED8E5] rounded-md text-sm"
+                />
+              </div>
+
+              <div>
+                <label className="block text-sm font-medium text-[#0C1E33] mb-2">
+                  Duração (horas)
+                </label>
+                <input
+                  type="number"
+                  min="1"
+                  max="8"
+                  placeholder="2"
+                  className="w-full px-3 py-2 border border-[#CED8E5] rounded-md text-sm"
+                />
+              </div>
+
+              <div>
+                <label className="block text-sm font-medium text-[#0C1E33] mb-2">
+                  Tópicos a estudar
+                </label>
+                <textarea
+                  rows={3}
+                  placeholder="Ex: Herança, Polimorfismo, Classes abstratas..."
+                  className="w-full px-3 py-2 border border-[#CED8E5] rounded-md text-sm"
+                ></textarea>
+              </div>
+            </div>
+
+            <div className="flex justify-end gap-3 mt-6">
+              <button
+                onClick={() => setMostrarAgendamento(false)}
+                className="px-4 py-2 text-[#495D72] border border-[#CED8E5] rounded-md hover:bg-gray-50"
+              >
+                Cancelar
+              </button>
+              <button
+                onClick={() => setMostrarAgendamento(false)}
+                className="px-4 py-2 bg-blue-500 text-white rounded-md hover:bg-blue-600 font-medium"
+              >
+                Agendar Estudo
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
