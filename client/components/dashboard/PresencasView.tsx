@@ -376,7 +376,7 @@ export function PresencasView() {
                 <tr key={cadeira.id} className="border-b border-[#CED8E5] hover:bg-[#F4F6F7]">
                   <td className="p-4">
                     <div>
-                      <p className="font-medium text-[#0C1E33] text-sm">{cadeira.nome}</p>
+                      <p className="font-normal text-gray-600 text-xs">{cadeira.nome}</p>
                       <p className="text-sm text-[#495D72]">{cadeira.codigo} • {cadeira.professor}</p>
                     </div>
                   </td>
