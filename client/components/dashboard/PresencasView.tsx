@@ -353,7 +353,7 @@ export function PresencasView() {
       <div className="bg-white border border-[#CED8E5] rounded-lg mb-8">
         <div className="p-6 border-b border-[#CED8E5]">
           <h3 className="text-lg font-semibold text-[#0C1E33] flex items-center gap-2">
-            <div className="w-1 h-6 bg-[#D7CE07] rounded"></div>
+            <div className="w-1 h-6 bg-gray-400 rounded"></div>
             Resumo por Cadeira
           </h3>
         </div>
@@ -573,7 +573,7 @@ export function PresencasView() {
               >
                 Fechar
               </button>
-              <button className="px-4 py-2 bg-[#D7CE07] text-[#0C1E33] rounded-md hover:bg-[#D7CE07]/90 font-medium">
+              <button className="px-4 py-2 bg-gray-400 text-[#0C1E33] rounded-md hover:bg-gray-400/90 font-medium">
                 Exportar Relatório
               </button>
             </div>

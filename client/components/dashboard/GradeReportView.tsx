@@ -298,24 +298,24 @@ export function GradeReportView() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
           <div className="text-center">
             <h3 className="text-sm font-medium text-[#495D72] mb-2">Média Atual</h3>
-            <p className="text-lg font-bold text-[#0C1E33]">{calcularMedia()}</p>
+            <p className="text-base font-semibold text-gray-700">{calcularMedia()}</p>
             <p className="text-sm text-[#495D72] mt-1">valores (0-20)</p>
           </div>
           <div className="text-center">
             <h3 className="text-sm font-medium text-[#495D72] mb-2">ECTS Realizados</h3>
-            <p className="text-lg font-bold text-[#0C1E33]">
+            <p className="text-base font-semibold text-gray-700">
               {notasData.reduce((sum, cadeira) => sum + cadeira.ects, 0)}
             </p>
             <p className="text-sm text-[#495D72] mt-1">créditos obtidos</p>
           </div>
           <div className="text-center">
             <h3 className="text-sm font-medium text-[#495D72] mb-2">Cadeiras</h3>
-            <p className="text-lg font-bold text-[#0C1E33]">{notasData.length}</p>
+            <p className="text-base font-semibold text-gray-700">{notasData.length}</p>
             <p className="text-sm text-[#495D72] mt-1">este semestre</p>
           </div>
           <div className="text-center">
             <h3 className="text-sm font-medium text-[#495D72] mb-2">Presenças Médias</h3>
-            <p className="text-lg font-bold text-[#0C1E33]">
+            <p className="text-base font-semibold text-gray-700">
               {Math.round(notasData.reduce((sum, cadeira) => sum + cadeira.presencas, 0) / notasData.length)}%
             </p>
             <p className="text-sm text-[#495D72] mt-1">taxa de presença</p>
