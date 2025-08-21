@@ -302,7 +302,7 @@ export function PlanoEstudosView() {
       <div className="mb-6">
         <div className="flex items-center justify-between mb-4">
           <h1 className="text-lg font-semibold text-[#0C1E33] flex items-center gap-3">
-            <BookOpen className="w-5 h-5 text-blue-500" />
+            <BookOpen className="w-5 h-5 text-[#D7CE07]" />
             Plano de Estudos
           </h1>
           <div className="flex items-center gap-3">
@@ -322,7 +322,7 @@ export function PlanoEstudosView() {
             </button>
             <button
               onClick={() => setMostrarAgendamento(true)}
-              className="flex items-center gap-2 px-3 py-1.5 bg-blue-500 text-white rounded-md hover:bg-blue-600 text-sm font-medium"
+              className="flex items-center gap-2 px-3 py-1.5 bg-[#D7CE07] text-black rounded-md hover:bg-[#D7CE07]/90 text-sm font-medium"
             >
               <Plus className="w-3.5 h-3.5" />
               Agendar Estudo
@@ -338,14 +338,14 @@ export function PlanoEstudosView() {
       {/* Estatísticas de Progresso */}
       <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6 text-center">
-          <Target className="w-8 h-8 text-blue-500 mx-auto mb-3" />
+          <Target className="w-8 h-8 text-[#D7CE07] mx-auto mb-3" />
           <h3 className="text-sm font-medium text-[#495D72] mb-2">Progresso ECTS</h3>
           <p className="text-lg font-bold text-[#0C1E33]">
             {estatisticas.ectsCompletos}/{estatisticas.totalEcts}
           </p>
           <div className="w-full bg-gray-200 rounded-full h-2 mt-2">
             <div 
-              className="bg-blue-500 h-2 rounded-full transition-all duration-300"
+              className="bg-[#D7CE07] h-2 rounded-full transition-all duration-300"
               style={{ width: `${progressoEcts}%` }}
             ></div>
           </div>
@@ -353,14 +353,14 @@ export function PlanoEstudosView() {
         </div>
 
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6 text-center">
-          <BookOpen className="w-8 h-8 text-blue-500 mx-auto mb-3" />
+          <BookOpen className="w-8 h-8 text-[#D7CE07] mx-auto mb-3" />
           <h3 className="text-sm font-medium text-[#495D72] mb-2">Cadeiras Completas</h3>
           <p className="text-lg font-bold text-[#0C1E33]">
             {estatisticas.cadeirasCompletas}/{estatisticas.totalCadeiras}
           </p>
           <div className="w-full bg-gray-200 rounded-full h-2 mt-2">
             <div 
-              className="bg-blue-500 h-2 rounded-full transition-all duration-300"
+              className="bg-[#D7CE07] h-2 rounded-full transition-all duration-300"
               style={{ width: `${progressoCadeiras}%` }}
             ></div>
           </div>
@@ -368,7 +368,7 @@ export function PlanoEstudosView() {
         </div>
 
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6 text-center">
-          <Award className="w-8 h-8 text-blue-500 mx-auto mb-3" />
+          <Award className="w-8 h-8 text-[#D7CE07] mx-auto mb-3" />
           <h3 className="text-sm font-medium text-[#495D72] mb-2">Média Atual</h3>
           <p className="text-lg font-bold text-[#0C1E33]">
             {estatisticas.mediaConcluidas.toFixed(1)}
@@ -377,7 +377,7 @@ export function PlanoEstudosView() {
         </div>
 
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6 text-center">
-          <TrendingUp className="w-8 h-8 text-blue-500 mx-auto mb-3" />
+          <TrendingUp className="w-8 h-8 text-[#D7CE07] mx-auto mb-3" />
           <h3 className="text-sm font-medium text-[#495D72] mb-2">Ano Atual</h3>
           <p className="text-lg font-bold text-[#0C1E33]">1º Ano</p>
           <p className="text-xs text-[#495D72] mt-1">2º Semestre</p>
@@ -636,7 +636,7 @@ export function PlanoEstudosView() {
               </button>
               <button
                 onClick={() => setMostrarAgendamento(false)}
-                className="px-4 py-2 bg-blue-500 text-white rounded-md hover:bg-blue-600 font-medium"
+                className="px-4 py-2 bg-[#D7CE07] text-black rounded-md hover:bg-[#D7CE07]/90 font-medium"
               >
                 Agendar Estudo
               </button>
