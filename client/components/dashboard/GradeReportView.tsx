@@ -327,7 +327,7 @@ export function GradeReportView() {
       <div className="bg-white border border-[#CED8E5] rounded-lg mb-6">
         <div className="p-6 border-b border-[#CED8E5]">
           <h3 className="text-base font-semibold text-[#0C1E33] flex items-center gap-2">
-            <div className="w-1 h-6 bg-[#D7CE07] rounded"></div>
+            <div className="w-1 h-6 bg-gray-400 rounded"></div>
             Notas por Cadeira
           </h3>
         </div>
@@ -397,7 +397,7 @@ export function GradeReportView() {
                     <td className="p-4 text-center">
                       <button
                         onClick={() => setCadeiraSelecionada(cadeira)}
-                        className="text-[#D7CE07] hover:text-[#D7CE07]/80 text-sm font-medium"
+                        className="text-gray-600 hover:text-gray-600/80 text-sm font-medium"
                       >
                         Ver Detalhes
                       </button>
@@ -414,7 +414,7 @@ export function GradeReportView() {
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6">
           <h3 className="text-base font-semibold text-[#0C1E33] mb-4 flex items-center gap-2">
-            <div className="w-1 h-6 bg-[#D7CE07] rounded"></div>
+            <div className="w-1 h-6 bg-gray-400 rounded"></div>
             Distribuição de Notas
           </h3>
           <div className="space-y-4">
@@ -438,7 +438,7 @@ export function GradeReportView() {
                   <span className="w-16 text-[#0C1E33] font-semibold text-sm">{faixa.faixa}</span>
                   <div className="flex-1 bg-gray-200 rounded-full h-2">
                     <div
-                      className="bg-[#D7CE07] h-2 rounded-full transition-all duration-300"
+                      className="bg-gray-400 h-2 rounded-full transition-all duration-300"
                       style={{ width: `${percentage}%` }}
                     ></div>
                   </div>
@@ -494,7 +494,7 @@ export function GradeReportView() {
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6">
           <div className="flex items-center justify-between mb-4">
             <h3 className="text-base font-semibold text-[#0C1E33] flex items-center gap-2">
-              <BookOpen className="w-5 h-5 text-[#D7CE07]" />
+              <BookOpen className="w-5 h-5 text-gray-600" />
               {cadeiraSelecionada.cadeira} - Detalhes das Avaliações
             </h3>
             <button
