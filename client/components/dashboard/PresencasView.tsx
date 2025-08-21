@@ -240,13 +240,13 @@ export function PresencasView() {
   const getCorSituacao = (situacao: string) => {
     switch (situacao) {
       case "adequada":
-        return "text-green-400 bg-green-100 border-green-200";
+        return "text-black bg-green-100 border-green-200";
       case "atencao":
-        return "text-amber-400 bg-amber-100 border-amber-200";
+        return "text-black bg-amber-100 border-amber-200";
       case "critica":
-        return "text-red-400 bg-red-100 border-red-200";
+        return "text-black bg-red-100 border-red-200";
       default:
-        return "text-gray-500 bg-gray-100 border-gray-200";
+        return "text-black bg-gray-100 border-gray-200";
     }
   };
 
@@ -395,18 +395,18 @@ export function PresencasView() {
                   <td className="p-4 text-center">
                     <div className="flex flex-col items-center">
                       <span className={`text-sm font-normal ${
-                        cadeira.percentualPresencas >= 90 ? "text-green-400" :
-                        cadeira.percentualPresencas >= 75 ? "text-amber-400" :
-                        "text-red-400"
+                        cadeira.percentualPresencas >= 90 ? "text-black" :
+                        cadeira.percentualPresencas >= 75 ? "text-black" :
+                        "text-black"
                       }`}>
                         {cadeira.percentualPresencas.toFixed(1)}%
                       </span>
                       <div className="w-16 bg-gray-200 rounded-full h-1 mt-1">
                         <div 
                           className={`h-1 rounded-full ${
-                            cadeira.percentualPresencas >= 90 ? "bg-green-400" :
-                            cadeira.percentualPresencas >= 75 ? "bg-amber-400" :
-                            "bg-red-400"
+                            cadeira.percentualPresencas >= 90 ? "bg-green-500" :
+                            cadeira.percentualPresencas >= 75 ? "bg-amber-500" :
+                            "bg-red-500"
                           }`}
                           style={{ width: `${Math.min(cadeira.percentualPresencas, 100)}%` }}
                         ></div>
