@@ -258,8 +258,8 @@ export function GradeReportView() {
   };
 
   const getStatusCadeira = (nota: number) => {
-    if (nota >= 10) return { status: "Aprovado", color: "text-green-600" };
-    return { status: "Reprovado", color: "text-red-600" };
+    if (nota >= 10) return { status: "Aprovado", color: "text-green-500" };
+    return { status: "Reprovado", color: "text-red-400" };
   };
 
   return (
@@ -378,7 +378,7 @@ export function GradeReportView() {
                       </span>
                     </td>
                     <td className="p-4 text-center">
-                      <span className={`font-medium ${estado.color}`}>
+                      <span className={`text-sm font-medium ${estado.color}`}>
                         {estado.status}
                       </span>
                     </td>
