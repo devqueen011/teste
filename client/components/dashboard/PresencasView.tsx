@@ -404,9 +404,9 @@ export function PresencasView() {
                       <div className="w-16 bg-gray-200 rounded-full h-1 mt-1">
                         <div 
                           className={`h-1 rounded-full ${
-                            cadeira.percentualPresencas >= 90 ? "bg-green-500" :
-                            cadeira.percentualPresencas >= 75 ? "bg-orange-500" :
-                            "bg-red-500"
+                            cadeira.percentualPresencas >= 90 ? "bg-green-400" :
+                            cadeira.percentualPresencas >= 75 ? "bg-amber-400" :
+                            "bg-red-400"
                           }`}
                           style={{ width: `${Math.min(cadeira.percentualPresencas, 100)}%` }}
                         ></div>
