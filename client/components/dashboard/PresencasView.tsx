@@ -381,16 +381,16 @@ export function PresencasView() {
                     </div>
                   </td>
                   <td className="p-4 text-center">
-                    <span className="text-gray-600 text-sm font-normal">{cadeira.totalAulas}</span>
+                    <span className="text-gray-700 text-sm font-normal">{cadeira.totalAulas}</span>
                   </td>
                   <td className="p-4 text-center">
-                    <span className="text-green-400 text-sm font-normal">{cadeira.presencas}</span>
+                    <span className="text-gray-700 text-sm font-normal">{cadeira.presencas}</span>
                   </td>
                   <td className="p-4 text-center">
-                    <span className="text-red-400 text-sm font-normal">{cadeira.faltas}</span>
+                    <span className="text-gray-700 text-sm font-normal">{cadeira.faltas}</span>
                   </td>
                   <td className="p-4 text-center">
-                    <span className="text-blue-400 text-sm font-normal">{cadeira.faltasJustificadas}</span>
+                    <span className="text-gray-700 text-sm font-normal">{cadeira.faltasJustificadas}</span>
                   </td>
                   <td className="p-4 text-center">
                     <div className="flex flex-col items-center">
