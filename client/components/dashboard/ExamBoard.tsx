@@ -70,7 +70,7 @@ export function ExamBoard() {
         <table className="w-full">
           <thead>
             <tr className="bg-white">
-              <th className="text-left p-4 text-[#495D72] text-base font-normal">
+              <th className="text-left p-4 text-[#495D72] text-sm font-normal">
                 <div className="flex items-center gap-2">
                   Exam Name
                   <ArrowUpDown className="w-4 h-4" />
@@ -115,12 +115,12 @@ export function ExamBoard() {
                 key={index}
                 className="bg-white border-b border-[#CED8E5] last:border-0"
               >
-                <td className="p-4 text-[#0C1E33] text-base">{exam.name}</td>
-                <td className="p-4 text-[#0C1E33] text-base">
+                <td className="p-4 text-[#0C1E33] text-sm">{exam.name}</td>
+                <td className="p-4 text-[#0C1E33] text-sm">
                   {exam.course}
                 </td>
-                <td className="p-4 text-[#0C1E33] text-base">{exam.date}</td>
-                <td className="p-4 text-[#0C1E33] text-base">{exam.time}</td>
+                <td className="p-4 text-[#0C1E33] text-sm">{exam.date}</td>
+                <td className="p-4 text-[#0C1E33] text-sm">{exam.time}</td>
                 <td className="p-4 text-[#0C1E33] text-sm">
                   {exam.location}
                 </td>
