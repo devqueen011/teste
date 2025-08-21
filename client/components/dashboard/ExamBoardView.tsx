@@ -148,28 +148,28 @@ export function ExamBoardView() {
   const getCorTipo = (tipo: string) => {
     switch (tipo) {
       case "Exame Final":
-        return "text-red-600 bg-red-50";
+        return "text-black bg-red-100";
       case "Exame de Recurso":
-        return "text-orange-600 bg-orange-50";
+        return "text-black bg-orange-100";
       case "Teste":
-        return "text-blue-600 bg-blue-50";
+        return "text-black bg-blue-100";
       case "Defesa de Projeto":
-        return "text-purple-600 bg-purple-50";
+        return "text-black bg-purple-100";
       default:
-        return "text-gray-600 bg-gray-50";
+        return "text-black bg-gray-100";
     }
   };
 
   const getCorEpoca = (epoca: string) => {
     switch (epoca) {
       case "Normal":
-        return "text-green-600 bg-green-50";
+        return "text-black bg-green-100";
       case "Recurso":
-        return "text-orange-600 bg-orange-50";
+        return "text-black bg-orange-100";
       case "Especial":
-        return "text-purple-600 bg-purple-50";
+        return "text-black bg-purple-100";
       default:
-        return "text-gray-600 bg-gray-50";
+        return "text-black bg-gray-100";
     }
   };
 
