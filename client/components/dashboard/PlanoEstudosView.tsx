@@ -319,6 +319,10 @@ export function PlanoEstudosView() {
               <Filter className="w-3.5 h-3.5" />
               Filtrar
             </button>
+            <button className="flex items-center gap-2 px-3 py-1.5 bg-blue-500 text-white rounded-md hover:bg-blue-600 text-sm font-medium">
+              <Plus className="w-3.5 h-3.5" />
+              Agendar Estudo
+            </button>
             <button className="flex items-center gap-2 px-3 py-1.5 bg-[#0C1E33] text-white rounded-md hover:bg-[#0C1E33]/90 text-sm font-medium">
               <Download className="w-3.5 h-3.5" />
               Exportar Plano
@@ -330,7 +334,7 @@ export function PlanoEstudosView() {
       {/* Estatísticas de Progresso */}
       <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6 text-center">
-          <Target className="w-8 h-8 text-[#D7CE07] mx-auto mb-3" />
+          <Target className="w-8 h-8 text-blue-500 mx-auto mb-3" />
           <h3 className="text-sm font-medium text-[#495D72] mb-2">Progresso ECTS</h3>
           <p className="text-lg font-bold text-[#0C1E33]">
             {estatisticas.ectsCompletos}/{estatisticas.totalEcts}
@@ -345,7 +349,7 @@ export function PlanoEstudosView() {
         </div>
 
         <div className="bg-white border border-[#CED8E5] rounded-lg p-6 text-center">
-          <BookOpen className="w-8 h-8 text-green-600 mx-auto mb-3" />
+          <BookOpen className="w-8 h-8 text-blue-500 mx-auto mb-3" />
           <h3 className="text-sm font-medium text-[#495D72] mb-2">Cadeiras Completas</h3>
           <p className="text-lg font-bold text-[#0C1E33]">
             {estatisticas.cadeirasCompletas}/{estatisticas.totalCadeiras}
