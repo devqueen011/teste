@@ -48,7 +48,7 @@ export function CourseCards() {
           className={`${course.color} border border-[#CED8E5] rounded-md p-4 relative text-base`}
         >
           {/* Course Title */}
-          <h3 className="text-[#262626] text-[13px] font-semibold mb-4 leading-tight">
+          <h3 className="text-[#262626] text-base font-semibold mb-4 leading-tight">
             {course.title} - {course.code}
           </h3>
 
@@ -59,28 +59,28 @@ export function CourseCards() {
           <div className="space-y-3">
             <div className="flex items-center gap-2">
               <User className="w-4 h-4 text-[#262626]" />
-              <span className="text-[#262626] text-[14px] font-light">
+              <span className="text-[#262626] text-base font-light">
                 {course.professor}
               </span>
             </div>
 
             <div className="flex items-center gap-2">
               <Calendar className="w-4 h-4 text-[#262626]" />
-              <span className="text-[#262626] text-[14px] font-light">
+              <span className="text-[#262626] text-base font-light">
                 {course.schedule}
               </span>
             </div>
 
             <div className="flex items-center gap-2">
               <Clock className="w-4 h-4 text-[#262626]" />
-              <span className="text-[#262626] text-[14px] font-light">
+              <span className="text-[#262626] text-base font-light">
                 {course.time}
               </span>
             </div>
 
             <div className="flex items-center gap-2">
               <MapPin className="w-4 h-4 text-[#262626]" />
-              <span className="text-[#262626] text-[14px] font-light">
+              <span className="text-[#262626] text-base font-light">
                 {course.location}
               </span>
             </div>

@@ -70,37 +70,37 @@ export function ExamBoard() {
         <table className="w-full">
           <thead>
             <tr className="bg-white">
-              <th className="text-left p-4 text-[#495D72] text-[13px] font-normal">
+              <th className="text-left p-4 text-[#495D72] text-base font-normal">
                 <div className="flex items-center gap-2">
                   Exam Name
                   <ArrowUpDown className="w-4 h-4" />
                 </div>
               </th>
-              <th className="text-left p-4 text-[#495D72] text-[12px] font-normal">
+              <th className="text-left p-4 text-[#495D72] text-sm font-normal">
                 <div className="flex items-center gap-2">
                   Course
                   <ArrowUpDown className="w-4 h-4" />
                 </div>
               </th>
-              <th className="text-left p-4 text-[#495D72] text-[12px] font-normal">
+              <th className="text-left p-4 text-[#495D72] text-sm font-normal">
                 <div className="flex items-center gap-2">
                   Date
                   <ArrowUpDown className="w-4 h-4" />
                 </div>
               </th>
-              <th className="text-left p-4 text-[#495D72] text-[12px] font-normal">
+              <th className="text-left p-4 text-[#495D72] text-sm font-normal">
                 <div className="flex items-center gap-2">
                   Time
                   <ArrowUpDown className="w-4 h-4" />
                 </div>
               </th>
-              <th className="text-left p-4 text-[#495D72] text-[12px] font-normal">
+              <th className="text-left p-4 text-[#495D72] text-sm font-normal">
                 <div className="flex items-center gap-2">
                   Location
                   <ArrowUpDown className="w-4 h-4" />
                 </div>
               </th>
-              <th className="text-left p-4 text-[#495D72] text-[12px] font-normal">
+              <th className="text-left p-4 text-[#495D72] text-sm font-normal">
                 <div className="flex items-center gap-2">
                   Status
                   <ArrowUpDown className="w-4 h-4" />
@@ -115,13 +115,13 @@ export function ExamBoard() {
                 key={index}
                 className="bg-white border-b border-[#CED8E5] last:border-0"
               >
-                <td className="p-4 text-[#0C1E33] text-[13px]">{exam.name}</td>
-                <td className="p-4 text-[#0C1E33] text-[13px]">
+                <td className="p-4 text-[#0C1E33] text-base">{exam.name}</td>
+                <td className="p-4 text-[#0C1E33] text-base">
                   {exam.course}
                 </td>
-                <td className="p-4 text-[#0C1E33] text-[13px]">{exam.date}</td>
-                <td className="p-4 text-[#0C1E33] text-[13px]">{exam.time}</td>
-                <td className="p-4 text-[#0C1E33] text-[12px]">
+                <td className="p-4 text-[#0C1E33] text-base">{exam.date}</td>
+                <td className="p-4 text-[#0C1E33] text-base">{exam.time}</td>
+                <td className="p-4 text-[#0C1E33] text-sm">
                   {exam.location}
                 </td>
                 <td className="p-4">
